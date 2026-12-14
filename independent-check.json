@@ -1,0 +1,12 @@
+{
+  "state": "passed",
+  "checks": {
+    "worlds": 240,
+    "proof_nodes": 240,
+    "proof_leaves": 240,
+    "brute_subsets": 197984,
+    "brute_worlds": 180,
+    "interval_pair_checks": 12890
+  },
+  "request_rows": 480
+}

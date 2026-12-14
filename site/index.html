@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A checked coordinate-uncertainty and pattern-capacity desk inspired by FoolProofJoint."
+    />
+    <title>Joint Margin · Count the patterns, then add uncertainty</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#workbench">Skip to workbench</a>
+    <header>
+      <a class="brand" href="#">JOINT MARGIN<span> / PATTERN PREFLIGHT</span></a
+      ><button id="theme">Dark view</button>
+    </header>
+    <main>
+      <section class="opening">
+        <p class="eyebrow">A COMPUTATIONAL FABRICATION STUDY / HARSH KASHYAP</p>
+        <h1>Count the patterns.<br />Then add uncertainty.</h1>
+        <div class="opening-bottom">
+          <p>
+            A different finger pattern is not necessarily distinguishable once
+            coordinates can move. Explore that boundary in a small, fully
+            checked model.
+          </p>
+          <a href="#workbench" class="primary"
+            >Try a joint pattern <span aria-hidden="true">↘</span></a
+          >
+        </div>
+      </section>
+      <section class="finding">
+        <p class="eyebrow">THE ACTUAL FINDING</p>
+        <h2>Exact search added no capacity.</h2>
+        <p>
+          It tied the strong all-seed greedy allocation in all
+          <strong>240 settings</strong>. Ideal uniqueness still became
+          pair-ambiguous in <strong>93 settings</strong> under the declared
+          coordinate uncertainty. These are authored settings, not measured
+          assembly errors.
+        </p>
+      </section>
+      <section id="workbench" tabindex="-1">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">01 / BUILD A FINITE PREFLIGHT</p>
+            <h2>What does your margin allow?</h2>
+          </div>
+          <button id="export" disabled>Export this preflight ↓</button>
+        </div>
+        <p class="scope">
+          A coordinate-interval model of finger centers. This does not certify
+          physical fit, strength, or a production cutting plan.
+        </p>
+        <div class="workspace">
+          <aside class="parameters">
+            <fieldset>
+              <legend>Fingers per edge</legend>
+              <div class="segmented" id="fingers">
+                <button data-n="1" aria-pressed="false">1</button
+                ><button data-n="2" aria-pressed="false">2</button
+                ><button data-n="3" aria-pressed="true">3</button
+                ><button data-n="4" aria-pressed="false">4</button>
+              </div>
+            </fieldset>
+            <label for="gap"
+              >Minimum nominal internal gap<select
+                id="gap"
+                aria-label="Minimum nominal internal gap"
+              >
+                <option value="4">4 mm</option>
+                <option value="6">6 mm</option>
+                <option value="8">8 mm</option>
+              </select></label
+            ><label for="end"
+              >Minimum nominal end clearance<select
+                id="end"
+                aria-label="Minimum nominal end clearance"
+              >
+                <option value="6">6 mm</option>
+                <option value="8">8 mm</option>
+              </select></label
+            >
+            <fieldset>
+              <legend>Orientation requirement</legend>
+              <div class="segmented">
+                <button id="reversible" aria-pressed="true">Reversible</button
+                ><button id="directional" aria-pressed="false">
+                  Directional
+                </button>
+              </div>
+            </fieldset>
+            <label for="tau"
+              >Pair uncertainty limit <strong id="tau-label">2 mm</strong
+              ><input id="tau" type="range" min="0" max="4" step="1" value="2"
+            /></label>
+            <p class="hint">
+              τ = 2ε. At τ = 2 mm, each coordinate interval extends ±1 mm.
+              Equality counts as ambiguous. Nominal geometry is checked before
+              adding uncertainty.
+            </p>
+            <label for="types"
+              >Distinct types you need<input
+                id="types"
+                type="number"
+                min="1"
+                max="8"
+                step="1"
+                value="4"
+            /></label>
+          </aside>
+          <div class="results">
+            <p id="status" role="status">Loading all 240 checked settings…</p>
+            <button id="retry" hidden>Retry loading</button>
+            <div id="loaded" hidden>
+              <div class="capacity-strip">
+                <div>
+                  <span>Exact capacity</span><strong id="exact">—</strong>
+                </div>
+                <div>
+                  <span>Strong greedy</span><strong id="greedy">—</strong>
+                </div>
+                <div>
+                  <span>Ideal distinct types</span
+                  ><strong id="distinct">—</strong>
+                </div>
+              </div>
+              <p id="request" role="status"></p>
+              <p id="ambiguities"></p>
+              <h3>Capacity as uncertainty increases</h3>
+              <svg
+                id="capacity-chart"
+                viewBox="0 0 600 260"
+                role="img"
+                aria-label="Exact and strong greedy capacities across all five uncertainty settings"
+              ></svg>
+              <p class="hint">
+                Solid: exact capacity. Outline: strong greedy. The two agree
+                throughout the study. τ is measured in millimeters.
+              </p>
+              <details>
+                <summary>Read capacity values and codebooks</summary>
+                <div id="capacity-values"></div>
+                <pre id="codebooks"></pre>
+              </details>
+            </div>
+          </div>
+        </div>
+        <section id="comparison" hidden>
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">02 / INSPECT A PAIR</p>
+              <h2>Where do their intervals overlap?</h2>
+            </div>
+          </div>
+          <p>
+            Choose from every nominally admissible canonical pattern, including
+            ones excluded by the directional requirement. Reversed patterns
+            belong to the same type. A pair is ambiguous in the study if either
+            orientation overlaps at every coordinate.
+          </p>
+          <div class="pair-controls">
+            <label for="pattern-a"
+              >Pattern A<select
+                id="pattern-a"
+                aria-label="Pattern A"
+              ></select></label
+            ><label for="pattern-b"
+              >Pattern B<select
+                id="pattern-b"
+                aria-label="Pattern B"
+              ></select></label
+            ><button id="orientation" aria-pressed="false">
+              Reverse B: off</button
+            ><button id="next-coordinate">Next coordinate →</button
+            ><button id="play">Trace coordinates</button>
+          </div>
+          <p id="pair-state" role="status"></p>
+          <div class="diagram-frame">
+            <svg
+              id="patterns"
+              viewBox="0 0 700 330"
+              role="img"
+              aria-label="Nominal finger centers and uncertain coordinate intervals"
+            ></svg>
+          </div>
+          <p class="hint">
+            Schematic finger positions and center intervals; not a mating
+            simulation or a cutting file. The highlighted coordinate can be
+            stepped manually. Each trace stops after one pass.
+          </p>
+          <details>
+            <summary>Read the exact coordinate intervals</summary>
+            <div id="coordinate-values"></div>
+          </details>
+        </section>
+        <details>
+          <summary>03 / Read the source, study and limits</summary>
+          <div class="reading">
+            <p>
+              Inspired by Park and colleagues’
+              <a
+                href="https://thijsroumen.eu/data/publications/2022-CHI-FoolProofJoint.pdf"
+                >FoolProofJoint (CHI 2022)</a
+              >, which uses ternary finger shifts while managing piece
+              interchangeability and symmetry. The source’s 217-model study is
+              separate from this independent model.
+            </p>
+            <p>
+              Our 24 nominal geometry contexts combine one through four fingers,
+              minimum gaps of 4/6/8 mm, and end clearances of 6/8 mm. Nominal
+              fingers and gaps are 8 mm wide; shifts are −2, 0 or +2 mm. Two
+              orientation modes and five uncertainty limits give 240 settings.
+              One-finger internal-gap contexts repeat the same geometry; these
+              are not independent observations.
+            </p>
+            <p>
+              Exact capacity tied strong greedy in every setting. The ideal
+              uniqueness control has pair ambiguities in 93 settings and
+              directional self-orientation ambiguities in 48, with overlap
+              between those counts. There are 52 settings with no eligible
+              pattern. Of 480 type-count requests in the tested grid, 246 have
+              no exact solution. These are finite proxy results, not measured
+              fabrication failures.
+            </p>
+            <p>
+              A separate checker reconstructed every graph from coordinate
+              intervals and verified every optimum using proper-coloring bounds.
+              It additionally enumerated 197,984 subsets for the 180 settings
+              with at most three fingers. A fresh run reproduced every
+              scientific output body. No author code, model corpus, hardware or
+              human-subject experiment was run.
+            </p>
+            <p>
+              Fixed correspondence and independent coordinate intervals omit
+              real slot geometry, kerf, elasticity, strength, registration and
+              out-of-plane constraints. Exact packing and greedy allocation are
+              standard methods; the addition is a transparent capacity preflight
+              with evidence. No new general algorithm or physical assembly
+              improvement is claimed.
+            </p>
+            <a href="https://github.com/Harsh23Kashyap/joint-margin"
+              >Code, protocol and saved results ↗</a
+            >
+          </div>
+        </details>
+        <footer>
+          Harsh Kashyap · Independent study and application. Credit for
+          FoolProofJoint remains with its authors.
+        </footer>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

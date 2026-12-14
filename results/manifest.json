@@ -1,0 +1,14 @@
+[
+  {
+    "file": "worlds.json.gz",
+    "uncompressed_sha256": "23dc0748531afb8d56b02c1c69034f13e1924d9acd226175e408f8fce3301c78"
+  },
+  {
+    "file": "requests.json",
+    "uncompressed_sha256": "d6e3560cbc051619725de3a7e265f99c753d6357fdd986a6c3599a50521f79cd"
+  },
+  {
+    "file": "summary.json",
+    "uncompressed_sha256": "c37232924a55377c85d1dbca7e3deed1a850f0778c921825a7e69a08ca07182a"
+  }
+]

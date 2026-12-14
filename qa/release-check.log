@@ -1,0 +1,16 @@
+PASS: 1100 arbitrary toy graphs through five vertices; no study outcomes executed.
+{
+  "state": "passed",
+  "checks": {
+    "worlds": 240,
+    "proof_nodes": 240,
+    "proof_leaves": 240,
+    "brute_subsets": 197984,
+    "brute_worlds": 180,
+    "interval_pair_checks": 12890
+  },
+  "request_rows": 480
+}
+PASS: all240worlds,480requests and full summary project exactly.
+{"state":"passed","pair_checks":28920,"self_checks":1378,"request_policy_checks":960}
+PASS: original science/execution seals, independent proofs, complete projection, browser math and fresh scientific bodies.

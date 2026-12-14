@@ -1,0 +1,18 @@
+{
+  "FINDINGS.md": "7c15c0252a9a21da8d1d3d4e92ccd7a47ef1deafe64979fa74c5c5e58f124023",
+  "FRESH_REPRODUCTION.json": "901bc066a0d459a1841ad9d938fdf97e138113658a975fa6880820b65774075c",
+  "PROTOCOL.md": "a92f252e4a61d180641d65b26ecb6be5618c930bead4255c7b72ee4cead6640d",
+  "READING.md": "43235ca369449dae1c0bb22f86f3fbd44b812c1cd088238cae9f74dcc9797a2c",
+  "SOURCE_EXECUTION.json": "1e2a942a7182c4eb55f40cbb076b3dffcd89b6ad45caa5048340b6c347c7c6c7",
+  "check_results.py": "ce768343bd0a96b328ca2212b6e68b9172776a9c1be1d9586aa586b43df1eb5b",
+  "independent-check.json": "7011f8225efeba63624051504eb7ca66900a56965f408d7e768f7f477f620409",
+  "packing.py": "9b6e6c86b675141a7724e1e6db181dd929b7c8b0a97880d533f091e1e0e34ae0",
+  "preflight.py": "0f355c79be9eb36bde063a351b423e28b50a3a904d9addae8fec738b18b2df3f",
+  "results/manifest.json": "49fc6f7a9ad2ed71a716f75a09eaaef9d8caf7b442dcec887d7593d727704c6e",
+  "results/requests.json": "d6e3560cbc051619725de3a7e265f99c753d6357fdd986a6c3599a50521f79cd",
+  "results/summary.json": "c37232924a55377c85d1dbca7e3deed1a850f0778c921825a7e69a08ca07182a",
+  "results/terminal.json": "99351e3590ec4106d29356f9a83c5bffb07ff5af37b656e72d28e7e1f3bdfc20",
+  "results/worlds.json.gz": "3d5f752045343b4a2d300d8be84419d0946d42012546270e5ffe75fab95b7974",
+  "sources/ACQUISITION.json": "03bc9b99ac4986a32785eb725493707f75da5eaf2d5b5c8b3bf94faf0bf4287c",
+  "study.py": "52b3ad8dbd0966868eda0028fba4b6c2a9921912c53ee5bec451cc12adeecbd1"
+}

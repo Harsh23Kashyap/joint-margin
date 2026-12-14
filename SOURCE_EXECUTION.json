@@ -1,0 +1,14 @@
+{
+  "protocol_commit": "b743aa5",
+  "runner_commit": "0df3434",
+  "checker_commit": "b8ca7ca",
+  "executed_commit": "b8ca7ca63b2ce75065e15777a84900c0278705bf",
+  "executed_source": {
+    "packing.py": "9b6e6c86b675141a7724e1e6db181dd929b7c8b0a97880d533f091e1e0e34ae0",
+    "study.py": "52b3ad8dbd0966868eda0028fba4b6c2a9921912c53ee5bec451cc12adeecbd1",
+    "check_results.py": "ce768343bd0a96b328ca2212b6e68b9172776a9c1be1d9586aa586b43df1eb5b",
+    "preflight.py": "0f355c79be9eb36bde063a351b423e28b50a3a904d9addae8fec738b18b2df3f"
+  },
+  "first_run_completed": true,
+  "unexpected_failure": false
+}

@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "scientific_bodies_identical": [
+    "manifest.json",
+    "worlds.json.gz",
+    "requests.json",
+    "summary.json"
+  ],
+  "timing_excluded": true
+}

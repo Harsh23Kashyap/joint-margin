@@ -1,0 +1,51 @@
+{
+  "name": "Thijs Roumen",
+  "checked_date": "2026-12-15",
+  "duplicate_checks": {
+    "original294": [],
+    "campaign": []
+  },
+  "sources": [
+    {
+      "file": "faculty.html",
+      "url": "https://tech.cornell.edu/people/thijs-roumen/",
+      "resolved_url": "https://tech.cornell.edu/people/thijs-roumen/",
+      "bytes": 184664,
+      "sha256": "b7a74b24a478bc28bdec4df6af0b543ff114517e698baac68c1c70825d6319c6"
+    },
+    {
+      "file": "personal.html",
+      "url": "https://thijsroumen.eu/",
+      "resolved_url": "https://thijsroumen.eu/",
+      "bytes": 58594,
+      "sha256": "a4b5f58b8da2ceff06c0f357ef5c1ee90b3c87fad6d39e0936e533614c2e3297"
+    },
+    {
+      "file": "paper.pdf",
+      "url": "https://thijsroumen.eu/data/publications/2022-CHI-FoolProofJoint.pdf",
+      "resolved_url": "https://thijsroumen.eu/data/publications/2022-CHI-FoolProofJoint.pdf",
+      "bytes": 3346808,
+      "sha256": "9a5e549356eb6ab011f37bcb034a90c2ca0ff05e46603b61d16d7efd45a91f5b"
+    },
+    {
+      "file": "hpi-project.html",
+      "url": "https://hpi.de/baudisch/projects/foolproofjoint.html",
+      "resolved_url": "https://hpi.de/baudisch/projects/foolproofjoint.html",
+      "bytes": 32362,
+      "sha256": "acf72d6f47751da3091addb86b4033aae4a61322d290d338559ff2c8edbdeeaf"
+    },
+    {
+      "file": "first-author-project.html",
+      "url": "https://kwpark.io/foolproofjoint/",
+      "resolved_url": "https://kwpark.io/foolproofjoint/",
+      "bytes": 13653,
+      "sha256": "a3b70503045c9a574088c791738372932fc8a0b7e32fa0c4057a6caa472b3e4f"
+    }
+  ],
+  "paper_reading": "Full12pages/all673layoutlines read through references. PDFpages9-11/Figures13-19 visually inspected; otherfiguresnotseparatelyvisuallyaudited.",
+  "role": "Cornell Tech assistant professor of information science, CS field member per official and personal pages",
+  "advising_availability": "not established",
+  "mail_sent": false,
+  "code_observation": "Primary HPI and first-author project pages contain paper/video/talk links; no implementation or217-model archive acquired. Focused search found no attributable code; not proof of global unavailability.",
+  "interpretation_boundary": "Independent finite shift-code interval/packing preflight; no full source/hardware/model-corpus reproduction."
+}
