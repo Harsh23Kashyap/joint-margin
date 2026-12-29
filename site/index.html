@@ -7,14 +7,14 @@
       name="description"
       content="A checked coordinate-uncertainty and pattern-capacity desk inspired by FoolProofJoint."
     />
-    <title>Joint Margin · Count the patterns, then add uncertainty</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%276%27 fill=%27%23ab3f20%27/%3E%3Ctext x=%2710%27 y=%2729%27 fill=%27%23faf7f0%27 font-size=%2727%27%3Ej%3C/text%3E%3C/svg%3E"><title>Joint Margin · Count the patterns, then add uncertainty</title>
+    <link rel="stylesheet" href="style.css?v=b41e9b40c274" />
   </head>
   <body>
     <a class="skip" href="#workbench">Skip to workbench</a>
     <header>
       <a class="brand" href="#">JOINT MARGIN<span> / PATTERN PREFLIGHT</span></a
-      ><button id="theme">Dark view</button>
+      ><button id="theme" aria-pressed="false">Dark view</button>
     </header>
     <main>
       <section class="opening">
@@ -32,7 +32,7 @@
         </div>
       </section>
       <section class="finding">
-        <p class="eyebrow">THE ACTUAL FINDING</p>
+        <p class="eyebrow">THE SAVED RESULT</p>
         <h2>Exact search added no capacity.</h2>
         <p>
           It tied the strong all-seed greedy allocation in all
@@ -46,7 +46,7 @@
         <div class="section-title">
           <div>
             <p class="eyebrow">01 / BUILD A FINITE PREFLIGHT</p>
-            <h2>What does your margin allow?</h2>
+            <h2>How many types fit these assumptions?</h2>
           </div>
           <button id="export" disabled>Export this preflight ↓</button>
         </div>
@@ -143,7 +143,7 @@
               <details>
                 <summary>Read capacity values and codebooks</summary>
                 <div id="capacity-values"></div>
-                <pre id="codebooks"></pre>
+                <pre id="codebooks" tabindex="0" role="region" aria-label="Scrollable saved codebooks and proof"></pre>
               </details>
             </div>
           </div>
@@ -173,9 +173,9 @@
                 aria-label="Pattern B"
               ></select></label
             ><button id="orientation" aria-pressed="false">
-              Reverse B: off</button
+              Reverse B</button
             ><button id="next-coordinate">Next coordinate →</button
-            ><button id="play">Trace coordinates</button>
+            ><button id="play" aria-pressed="false">Trace coordinates</button>
           </div>
           <p id="pair-state" role="status"></p>
           <div class="diagram-frame">
@@ -252,6 +252,6 @@
         </footer>
       </section>
     </main>
-    <script type="module" src="app.js"></script>
+    <script type="module" src="app.js?v=1dd97c1e8270"></script>
   </body>
 </html>

@@ -20,6 +20,7 @@ function stopTrace() {
   clearTimeout(timer);
   timer = null;
   el("play").textContent = "Trace coordinates";
+  el("play").setAttribute("aria-pressed", "false");
 }
 function svgElement(parent, tag, attributes, text) {
   const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
@@ -174,7 +175,7 @@ function renderPair() {
   el("pair-state").textContent =
     `${same ? "Same type: overlap in its permitted orientation is expected. " : `Two different types: ${either ? "at least one orientation is ambiguous" : "both orientations are separated"}. `}Shown orientation: ${shown.ambiguous ? "all coordinate intervals overlap" : "at least one coordinate separates"}. ${ineligible ? "At least one selected pattern fails the directional self-orientation requirement." : ""} Highlighted coordinate ${state.coordinate + 1} of ${state.n}.`;
   el("orientation").setAttribute("aria-pressed", String(state.reversed));
-  el("orientation").textContent = `Reverse B: ${state.reversed ? "on" : "off"}`;
+
   state.coordinate %= state.n;
   const svg = el("patterns"),
     narrow = matchMedia("(max-width:600px)").matches;
@@ -362,6 +363,9 @@ function render() {
   renderPair();
 }
 async function load() {
+  stopTrace(); data = null; world = null;
+  el("loaded").hidden = true; el("comparison").hidden = true; el("export").disabled = true;
+  el("status").textContent = "Loading saved settings…";
   el("retry").hidden = true;
   try {
     const response = await fetch("study.json");
@@ -405,7 +409,7 @@ el("tau").addEventListener("input", () => {
   state.tau = Number(el("tau").value);
   render();
 });
-el("types").addEventListener("change", renderRequest);
+el("types").addEventListener("input", renderRequest);
 for (const [id, key] of [
   ["pattern-a", "a"],
   ["pattern-b", "b"],
@@ -443,11 +447,14 @@ el("play").addEventListener("click", () => {
     frame++;
     if (frame < state.n) {
       el("play").textContent = "Stop trace";
+      el("play").setAttribute("aria-pressed", "true");
       timer = setTimeout(step, 700);
     } else stopTrace();
   }
   step();
 });
+matchMedia("(prefers-reduced-motion:reduce)").addEventListener("change", e => { if(e.matches) stopTrace(); });
+el("workbench").querySelector(".parameters").addEventListener("focusin", stopTrace);
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) stopTrace();
 });
@@ -457,7 +464,7 @@ new IntersectionObserver((entries) => {
 el("retry").addEventListener("click", load);
 el("theme").addEventListener("click", () => {
   const dark = document.body.classList.toggle("dark");
-  el("theme").textContent = dark ? "Light view" : "Dark view";
+  el("theme").setAttribute("aria-pressed", String(dark));
 });
 window.addEventListener("resize", () => {
   stopTrace();
