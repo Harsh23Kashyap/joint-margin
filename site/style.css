@@ -404,3 +404,19 @@ footer {
     font-size: 19px;
   }
 }
+
+@media (max-width: 480px) {
+  h1, h2, h3 { overflow-wrap: anywhere; }
+  main > section, label { min-width: 0; }
+
+  .section-title { flex-wrap: wrap; }
+  :is(#gap,#end,#fingers,#types,#pattern-a,#pattern-b,#orientation) { max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+  .primary { white-space: normal; gap: 10px; max-width: 100%; }
+  .parameters { grid-template-columns: minmax(0, 1fr); }
+  .parameters fieldset, .pair-controls label { min-width: 0; }
+  .parameters input, .pair-controls select { max-width: 100%; }
+  main :is(p, button, label) { overflow-wrap: anywhere; }
+}
